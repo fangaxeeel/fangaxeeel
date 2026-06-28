@@ -1,7 +1,7 @@
 ## Hi there, I'm Axel! 👋
 
 ### About Me
-I am a third year BS Computer Science student at Ateneo de Manila University specializing in Data Science and Analytics. I constantly hone my skills in machine learning, statistical analysis, and software development, and I am always eager to learn new technologies!
+I am a fourth year BS Computer Science student at Ateneo de Manila University specializing in Data Science and Analytics. I constantly hone my skills in machine learning, statistical analysis, and software development, and I am always eager to learn new technologies!
 
 Connect with me at: <br>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/princeaxelfang)
